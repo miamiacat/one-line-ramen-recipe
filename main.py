@@ -21,6 +21,8 @@ RECIPE = (
 
 assert 1 <= len(RECIPE) <= 200, f"Recipe must be 1-200 chars: {len(RECIPE)}"
 assert "\n" not in RECIPE, "Recipe must be one line"
+# Enforce a single sentence ending cleanly with one final period.
+assert RECIPE.count(".") == 1 and RECIPE.endswith("."), "Recipe must be a single sentence"
 
 
 def main() -> None:

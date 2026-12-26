@@ -9,3 +9,5 @@ One sentence, 198 characters, a complete ramen you can cook tonight: chicken sto
 `main.py` (stdlib only, no network) writes the line deterministically to `$MAKEFUN_OUTPUT_DIR/entry.txt`. `CANDIDATES.md` records the alternate lines that were drafted and why the gelatin trick won.
 
 MIT licensed.
+
+The key trick is dissolving a single teaspoon of plain gelatin into the quick garlic-and-ginger chicken stock simmer, delivering the silky, lip-coating collagen mouthfeel of a 12-hour bone broth in ten minutes with everyday supermarket ingredients.
